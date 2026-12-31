@@ -1,250 +1,88 @@
-
-<!-- Contact form data sheet =   https://docs.google.com/spreadsheets/d/1CydUkqsSVfyJfaNI32ikdKPq_IJrYJoR2loieBugbmQ/edit?gid=0#gid=0 -->
-
-<!DOCTYPE html>
-<html lang='en' dir='ltr'>
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset='utf-8'>
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width", initial-scale="1.0">
- <title>My Portfolio </title>
- <link rel="shortcut icon" href="/public/images/Mien.jpg" type="image/x-icon">
- <script src="https://kit.fontawesome.com/f2f5e930d6.js" crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashutosh Dwivedi | Java & Backend Developer Portfolio</title>
+  <meta name="description" content="Explore Ashutosh Dwivedi's Java, Spring Boot and MySQL skills, software projects and professional experience.">
+  <meta name="theme-color" content="#101114">
+  <meta property="og:title" content="Ashutosh Dwivedi | Developer Portfolio">
+  <meta property="og:description" content="Java, backend development, software projects and professional experience.">
+  <link rel="icon" href="public/images/Mien.jpg">
+  <link rel="stylesheet" href="public/css/styles.css">
 </head>
-<link rel="stylesheet" href="public/css/styles.css">
 <body>
- <div class="header" id="home">
-    <div class="container">
-        <nav>
-            <img src=".//public/images/logo.jpg" alt="image" class="logo">
-            <ul id="sidemenu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#portfolio">Projects</a></li>
-                <!-- <li><a href="#">Project</a></li> -->
-                <li><a href="#contact">Contact</a></li>
-                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
-            </ul>
-            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
-        </nav>
-    </div>
-    <div class="home-text">
-        <h1>Hi, Myself <span>Ashutosh Dwivedi</span><br>Diploma holder and Btech Graduate</h1>
-        <h3>I am <span> </span></h3>
-    </div>
-</div>
-
-
-<!-- ==============About================ -->
-
-
- <div id="about">
-    <div class="container">
-        <div class="row">
-            <div class="col-1">
-                <img src=".//public/images/Mien.jpg" alt="Ashutosh">
-            </div>
-            <div class="col-2">
-                <h1 class="sub-title">About Me</h1>
-                <p>Hii there, it's <span class="name" >Ashutosh Dwivedi</span> .As a B.Tech Graduate specialized in Computer Science and Engineering from Acropolis Institute of Technology and Research, Indore
-                     (M.P), I am passionate about technology with a particular interest in web coding. I have a solid foundation in data structures and algorithms and enjoy tackling algorithmic challenges. I am eager to contribute to a dynamic organization where I can apply and expand my skills, working on real-world projects that drive growth and innovation.
-
-                </p>
-                <div class="tab-titles">
-                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
-                    <!-- <p class="tab-links" onclick="opentab('experience')">Experience</p> -->
-                    <p class="tab-links" onclick="opentab('education')">Education</p>
-                </div>  
-                <div class="tab-contents active-tab" id="skills">
-                    <ul>
-                        <li><span>Programming language</span><br> C, Java, Javascript</li>
-                        <li><span>Framework</span><br>Springboot</li>
-                        <li><span>Database</span><br>MySQL</li>
-                        <li><span>Development</span><br>HTML, CSS</li>
-                        <li><span>Development Ecosystem</span><br>GitHub, VS Code</li>
-                        <li><span>Courseworks</span><br>Data Structures, Computer Networks, Algorithms, OOPS, DBMS, Machine Learning <li>
-
-                    </ul>
-                </div> 
-                <!-- <div class="tab-contents" id="experience">
-                    <ul>
-                        <li><span>C++</span></li>
-                        <li><span>HTML</span></li>
-                        <li><span>CSS</span></li>
-                        <li><span>JS</span></li>
-                    </ul>
-                </div> -->
-                <div class="tab-contents" id="education">
-                    <ul>
-                        <li><span>2023-2026 ( B.Tech )</span><br> Acropolis Institute of Technology and Research, Indore<br><span class="b"></span>
-                        <li><span>2019-2022 ( Diploma )</span><br> Shri Vaishnav Polytechnic Institute, Indore<br><span class="b"></span>
-                        <li><span>2019  ( Class XII )</span><br>D.A.V. Public School, Amlori, M.P.<br><span class="b">Percentage-</span> 72.20</li>
-                        <li><span>2017  ( Class X )</span><br>D.A.V. Public School, Amlori, M.P.<br><span class="b">CGPA- </span>7.8</li>
-                    </ul>
-                </div>                                
-            </div>
-        </div>
-    </div> 
- </div>
-
-
- <!-- =======================services================ -->
-
-
- <!-- =========================Portfolio=============== -->
-
-<div id="portfolio">
-    <div class="container">
-        <h1 class="sub-title">My Work</h1>
-        <div class="work-list">
-            <div class="work">
-                 <img src=".//public/images/path.png"> <!-- //poster section of canva -->
-                 <div class="layer">
-                    <h3>Path_Visualisor</h3>
-                    <p>Dynamic Path Finder and Visualisor showing algorithm implementation</p>
-                        <a href="https://github.com/Ashutosh-ad/Path_Visualiser" target="_blank"><i class="fa-solid fa-square-up-right"></i></a>
-                 </div>
-            </div>
-            <div class="work">
-                <img src="public/images/Food.jpeg">
-                <div class="layer">
-                    <h3>Receipe_card</h3>
-                    <p>Demo of a recipe card created using HTML and CSS</p>
-                        <a href="https://github.com/Ashutosh-ad/Recipe-Card" target="_blank"><i class="fa-solid fa-square-up-right"></i></a>
-                 </div>
-            </div>
-            <div class="work">
-                <img src="public\images\bakery.jpeg">
-                <div class="layer">
-                    <h3>Techstore:Bakery Managment MERN based project</h3>
-                    <p>Responsive full Stack web application for managing Bakery.</p>
-                    <a href="https://github.com/Ashutosh-ad/Bakery-Management"><i class="fa-solid fa-square-up-right"></i></a>
-                 </div>
-            </div>
-        </div>
-        <a href="#" class="btn">See More</a>
-    </div>
-</div>
-
-
-<!-- ===============Contact=============== -->
-
-<div id="contact">
-    <div class="container">
-        <div class="row">
-            <div class="contact-left">
-                <h1 class="sub-title">Contact Me</h1>
-                <p><i class="fa-solid fa-at"></i>ashutoshdwivedi230008@acropolis.in</p>
-                <p><i class="fa-solid fa-house-chimney"></i>Indore, (M.P.), 452010</p>
-                <div class="social-icons">
-                    <a href="https://www.linkedin.com/in/ashutoshdwivedi1103/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://www.instagram.com/aasshu.touches/" target="_blank "><i class="fa-brands fa-instagram"></i></i></a>
-                    <a href="https://github.com/Ashutosh-ad" target="_blank"><i class="fa-brands fa-github"></i></a>
-                </div>
-                <a href="./public/images/Ashutosh_DTek.pdf" download class="btn btn-2">Download CV</a>
-            </div>
-            <div class="contact-right">
-                <form name="submit-to-google-sheet">
-                    <input type="text" name="Name" placeholder="Your Name" autocomplete="off" required>
-                    <input type="email" name="Email" placeholder="Your Email" autocomplete="off" required>
-                    <textarea name="Message" rows="9" placeholder="Your Message"></textarea>
-                    <button type="submit" class="btn btn-2">Submit</button>
-                </form>
-                <span id="msg"></span>
-            </div>
-        </div>
-    </div>
-    <div class="copyright">
-        <p>Made with 💛 in Indore @2025</p>
-    </div>
-</div>
-
-
- <script>
-
-    var tablinks = document.getElementsByClassName("tab-links");
-    var tabcontents = document.getElementsByClassName("tab-contents");
-
-    function opentab(tabname){
-        for(tablink of tablinks){
-            tablink.classList.remove("active-link");
-        }
-        for(tabcontent of tabcontents){
-            tabcontent.classList.remove("active-tab");
-        }
-        event.currentTarget.classList.add("active-link");
-        document.getElementById(tabname).classList.add("active-tab");
-    }
-
- </script>
- 
- 
-<script>
-    const scriptURL = 'https://script.google.com/macros/s/AKfycbxLZgnqI1F9j446-qWoEHu6OG1npPO5ZxwjL8XVcAoHzvupRaeycXl4TAVGXiyxNMw93A/exec';
-
-    const form = document.forms['submit-to-google-sheet'];
-    const msg = document.getElementById("msg");
-    const submitBtn = form.querySelector('button[type="submit"]');
-
-    form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-
-        submitBtn.disabled = true;
-        submitBtn.innerText = "Sending...";
-        msg.innerHTML = "";
-
-        try {
-            const response = await fetch(scriptURL, {
-                method: 'POST',
-                body: new FormData(form)
-            });
-
-            if (!response.ok) {
-                throw new Error("HTTP Error: " + response.status);
-            }
-
-            const data = await response.text();
-            if (data.trim() !== "Success") {
-                throw new Error(data);
-}   
-
-            msg.style.color = "green";
-            msg.innerHTML = "Message sent successfully!";
-            form.reset();
-
-            setTimeout(() => {
-                msg.innerHTML = "";
-            }, 5000);
-
-        } catch (error) {
-            msg.style.color = "red";
-            msg.innerHTML = "Error: " + error.message;
-            console.error("Error!", error);
-
-        } finally {
-            submitBtn.disabled = false;
-            submitBtn.innerText = "Submit";
-        }
-    });
-</script>
-
-  <!-- =============== menu script============= -->
-
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#home"><span>AD.</span> Ashutosh Dwivedi</a>
+      <div class="nav-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="home" class="container hero">
+      <div>
+        <p class="eyebrow">SOFTWARE DEVELOPMENT · JAVA / BACKEND</p>
+        <h1>Hi, I'm Ashutosh.<br><span>I build software.</span></h1>
+        <p class="intro">Computer Science &amp; Engineering background, Java backend internship experience, and a professional foundation in fintech and healthcare operations. I enjoy turning real-world requirements into practical software.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore projects</a><a class="button" href="public/images/Ashutosh_DTek.pdf" download>Download resume</a></div>
+        <div class="social"><a href="https://github.com/Ashutosh-ad" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/ashutoshdwivedi1103/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+      </div>
+      <div class="portrait"><img src="public/images/Mien.jpg" alt="Portrait of Ashutosh Dwivedi" width="360" height="420"><div class="portrait-caption">Java · Spring Boot · MySQL</div></div>
+    </section>
+    <section id="about" class="container section">
+      <p class="eyebrow">01 / ABOUT</p><h2>Engineering with an operations mindset.</h2>
+      <div class="two-col"><p>My focus is Java and backend application development, including REST APIs and relational databases. Through my professional work, I've developed a practical understanding of process quality, troubleshooting, documentation and user needs.</p><div class="panel"><h3>Education</h3><p>B.Tech, Computer Science &amp; Engineering<br>Acropolis Institute of Technology and Research · 2023–2026</p><p>Diploma, Computer Science &amp; Engineering<br>Shri Vaishnav Polytechnic Institute · 2019–2022</p></div></div>
+    </section>
+    <section id="skills" class="container section">
+      <p class="eyebrow">02 / TOOLKIT</p><h2>Technical skills</h2>
+      <div class="skills-grid"><article class="panel"><h3>Backend</h3><p>Core Java · OOP · Spring Boot · REST APIs · JDBC</p></article><article class="panel"><h3>Databases</h3><p>MySQL · SQL · Relational database design</p></article><article class="panel"><h3>Frontend</h3><p>JavaScript · React · HTML · CSS</p></article><article class="panel"><h3>Tools &amp; fundamentals</h3><p>Git · GitHub · Maven · Data structures · DBMS</p></article></div>
+    </section>
+    <section id="experience" class="container section">
+      <p class="eyebrow">03 / EXPERIENCE</p><h2>Professional experience</h2>
+      <div class="timeline">
+        <article class="panel"><p class="eyebrow">TECHNICAL INTERNSHIP</p><h3>Java Backend Intern · TrickyCoders</h3><p>Jul – Oct 2025</p><p>Worked with Java, Spring Boot, MySQL and REST APIs, using Git and GitHub in the development workflow.</p></article>
+        <article class="panel"><h3>Record Retrieval Specialist · Annova Solutions</h3><p>Joined Oct 2025</p><p>Coordinated medical-record requests with provider offices, maintained case documentation and followed confidentiality and quality procedures.</p></article>
+        <article class="panel"><h3>Operations &amp; Customer Support · TaskUs</h3><p>Mar 2022 – Sep 2025</p><p>Experience in fintech customer support, KYC screening, policy-based reviews, case resolution and floor support for colleagues.</p></article>
+      </div>
+    </section>
+    <section id="projects" class="container section">
+      <p class="eyebrow">04 / SELECTED WORK</p><h2>Software projects</h2><p class="section-intro">Selected projects with source code and demonstrations where available.</p>
+      <div class="projects-grid">
+        <article class="project panel">
+          <div class="project-art"><span>01 / CAMPUSOS</span><div class="mock-window" aria-hidden="true"><div class="mock-top">CampusOS <span>● ● ●</span></div><div class="mock-body"><div class="mock-side"></div><div class="mock-content"><div class="mock-stats"><i></i><i></i><i></i></div><b></b><b></b><b></b></div></div></div></div>
+          <div class="project-body"><p class="project-status">Desktop app + separate web demo</p><h3>CampusOS — Student Management System</h3><p>Extended an existing Java Swing project with role-based dashboards, student and course management, enrollment workflows and password security.</p><div class="tags"><span>Java</span><span>Swing</span><span>MySQL</span><span>JDBC</span></div><div class="actions"><a class="button primary" href="https://student-campusos-demo.netlify.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a class="button" href="https://github.com/Ashutosh-ad/Student-Management-System" target="_blank" rel="noopener noreferrer">Source code ↗</a></div><p class="fine">The browser demo uses sample data and local storage; it is separate from the Java desktop application.</p></div>
+        </article>
+        <article class="project panel">
+          <div class="project-art path-art"><span>02 / ALGORITHMS</span><img src="public/images/path.png" alt="Pathfinding Visualizer project illustration" loading="lazy"></div>
+          <div class="project-body"><p class="project-status">Learning project</p><h3>Pathfinding Visualizer</h3><p>Interactive grid-based application for exploring graph traversal, obstacle placement, node animations and shortest-path reconstruction.</p><div class="tags"><span>React</span><span>JavaScript</span><span>CSS</span></div><div class="actions"><a class="button" href="https://github.com/Ashutosh-ad/Pathfinding-Visualizer" target="_blank" rel="noopener noreferrer">Source code ↗</a></div><p class="fine">Current implementation uses distance-based node selection on an unweighted grid.</p></div>
+        </article>
+      </div>
+      <article class="panel prototype"><div><p class="eyebrow">IN PROGRESS</p><h3>JobFit — Job search workflow prototype</h3><p>An AI-assisted personal project exploring job-search workflow automation. Prototype under development; not presented as a finished product.</p></div><span class="status">Prototype</span></article>
+      <p class="more"><a href="https://github.com/Ashutosh-ad?tab=repositories" target="_blank" rel="noopener noreferrer">Explore more repositories ↗</a></p>
+    </section>
+    <section id="contact" class="container section">
+      <p class="eyebrow">05 / CONTACT</p><h2>Let's connect.</h2>
+      <div class="two-col"><div><p>Interested in software engineering and backend development opportunities.</p><div class="social"><a href="mailto:ashutoshdwivedi230008@acropolis.in">Email me ↗</a><a href="https://www.linkedin.com/in/ashutoshdwivedi1103/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/Ashutosh-ad" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+      <form class="panel" name="submit-to-google-sheet"><label for="name">Name</label><input id="name" name="Name" autocomplete="name" required><label for="email">Email</label><input id="email" type="email" name="Email" autocomplete="email" required><label for="message">Message</label><textarea id="message" name="Message" rows="5" required></textarea><button class="button primary" type="submit">Send message</button><p id="msg" role="status" aria-live="polite"></p></form></div>
+    </section>
+  </main>
+  <footer class="container footer">© 2026 Ashutosh Dwivedi <a href="#home">Back to top ↑</a></footer>
   <script>
-
-      var sidemeu = document.getElementById("sidemenu");
-
-      function openmenu(){
-        sidemeu.style.right = "0";
-      }
-
-      function closemenu(){
-        sidemeu.style.right = "-200px";
-      }
-
+    const form = document.forms['submit-to-google-sheet'];
+    const msg = document.getElementById('msg');
+    const submit = form.querySelector('button');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      submit.disabled = true; msg.textContent = 'Sending…';
+      try {
+        const response = await fetch('https://script.google.com/macros/s/AKfycbxLZgnqI1F9j446-qWoEHu6OG1npPO5ZxwjL8XVcAoHzvupRaeycXl4TAVGXiyxNMw93A/exec', {method:'POST', body:new FormData(form)});
+        if (!response.ok || (await response.text()).trim() !== 'Success') throw new Error('Submission failed');
+        msg.textContent = 'Message sent successfully.'; form.reset();
+      } catch {
+        msg.textContent = 'Message could not be sent. Please use the email link instead.';
+      } finally { submit.disabled = false; }
+    });
   </script>
-
-
-
 </body>
 </html>
