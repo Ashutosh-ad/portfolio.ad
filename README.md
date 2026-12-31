@@ -1,77 +1,41 @@
-
 # Ashutosh Dwivedi | Developer Portfolio
 
-![HTML](https://img.shields.io/badge/HTML-5-E34F26)
-![CSS](https://img.shields.io/badge/CSS-3-1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E)
-![Node.js](https://img.shields.io/badge/Node.js-Express-339933)
-
-## Overview
-
-A personal developer portfolio showcasing my technical
-skills, educational background, and software development
-projects.
+A responsive developer portfolio focused on Java and backend development, professional experience, and selected software projects.
 
 ## Features
 
-- Personal introduction
-- Technical skills showcase
-- Educational background
-- Project gallery with GitHub links
-- Downloadable resume
-- Contact form integration
-- Social profile links
-- Mobile navigation
+- Technical skills, education and professional experience
+- CampusOS desktop project and separate interactive browser demo
+- Pathfinding Visualizer source code
+- JobFit prototype, clearly marked in progress
+- Downloadable resume and existing Google Apps Script contact integration
+- Responsive layouts, keyboard focus indicators and reduced-motion support
 
-## Technology Stack
-
-- HTML5
-- CSS3
-- JavaScript
-- Node.js
-- Express.js
-- Google Apps Script
-- Font Awesome
-
-## Project Structure
-
-portfolio.ad/
-- index.html
-- script.js
-- public/css/
-- public/images/
-- package.json
-- netlify.toml
-- README.md
-
-## Getting Started
-
-Clone the repository and navigate to the project folder.
+## Local preview
 
 ```bash
-git clone https://github.com/Ashutosh-ad/portfolio.ad.git
-cd portfolio.ad
 npm install
 npm start
 ```
 
-Open http://localhost:3000 in your browser.
+Open http://localhost:3000. The frontend is also static and can be hosted on Netlify using the repository root as the publish directory.
 
-## Future Improvements
+## Project links
 
-- Improved professional experience section
-- Live project demonstrations
-- Enhanced accessibility
-- Performance optimization
-- Improved contact form security
-- Automated testing
+- [CampusOS source](https://github.com/Ashutosh-ad/Student-Management-System)
+- [CampusOS browser demo](https://student-campusos-demo.netlify.app/)
+- [Pathfinding Visualizer](https://github.com/Ashutosh-ad/Pathfinding-Visualizer)
 
-## Connect With Me
+The CampusOS browser demo uses fictional data and local storage; it is not connected to the desktop application's MySQL database.
 
-- GitHub: https://github.com/Ashutosh-ad
-- LinkedIn: https://www.linkedin.com/in/ashutoshdwivedi1103/
+## Pending verification
 
-## Author
+- Replace the existing resume asset with the latest verified master resume.
+- Confirm certification titles and credentials before publishing them.
+- Test the contact form and responsive layout in a browser.
+- Confirm deployment settings and preview URL.
 
-Ashutosh Dwivedi
-Computer Science & Engineering Graduate
+## Connect
+
+- [GitHub](https://github.com/Ashutosh-ad)
+- [LinkedIn](https://www.linkedin.com/in/ashutoshdwivedi1103/)
